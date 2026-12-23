@@ -1,9 +1,8 @@
 ---
 title: "Where does epidemiology stand?"
-subtitle: "EPIB 706 · Unit 1 · Reflections on epidemiology's past and present"
+subtitle: "EPIB 706 · Unit 1 · The backstory"
 author: "Sam Harper"
 date: 2027-01-07
-date-format: "dddd, MMMM D, YYYY"
 format:
   revealjs:
     theme: [default, custom.scss]
@@ -12,111 +11,185 @@ format:
     slide-number: true
     auto-stretch: false
     embed-resources: true
+    include-in-header:
+      text: |
+        <style>
+        .timeline { display: grid; grid-template-columns: 4em 1fr; column-gap: 0.8em; row-gap: 0.55em; font-size: 0.8em; }
+        .timeline p { margin: 0; }
+        .timeline > div:nth-child(odd) { color: #377eb8; font-weight: 700; text-align: right; }
+        .timeline > div:nth-child(even) { border-left: 4px solid #cccccc; padding-left: 0.8em; }
+        .timeline .today { border-left-color: #ED1B2F !important; }
+        </style>
 title-slide-attributes:
     data-background-image: "images/mcgill-epi-logo.png"
     data-background-size: 30%
     data-background-position: 50% 90%
 editor: source
-bibliography: ../EPIB706.bib
-csl: ../chicago-syllabus.csl
-nocite: |
-  @daveysmith2019, @lesko2020
 ---
 
-## Where this fits in your training {.vcenter}
+## You're joining this argument late {.vcenter}
 
-::::::: roomy
-:::::: msg-list
-::: msg-item
-**You've just learned "modern" epidemiology**\
-Potential outcomes, DAGs, estimands, bias analysis
+::::::: flush
+:::::: timeline
+::: {}
+1957
 :::
-
-::: msg-item
-**That toolkit is fairly recent**\
-Much of it took shape over the last 30-40 years
+::: {}
+**Morris, *Uses of Epidemiology*.** Start with the health problem; methods follow
 :::
-
-::: msg-item
-**This week: step back from the tools**\
-What is the discipline *for*, and how did we get here?
+::: {}
+1986
 :::
-::::::
-:::::::
-
-::: notes
-(~1:00) The methods sequence gives you a particular, fairly recent version of epidemiology. That's not a criticism. It's a very powerful toolkit. But it helps to know that it's one version, that it has a history, and that some senior people in the field think it has costs as well as benefits.
+::: {}
+**Rothman, *Modern Epidemiology*.** Start with concepts and causal theory. Same year: Robins, and Greenland & Robins, on formal causal inference
 :::
-
-## Why I think this matters for you {.vcenter}
-
-::::::: roomy
-:::::: msg-list
-::: msg-item
-**You'll be asked where your work fits**\
-"Risk factor", "consequential", "causal", "descriptive": these labels carry baggage
+::: {}
+1995–96
 :::
-
-::: msg-item
-**Debates about the field shape what gets funded and published**\
-And what your committee and reviewers expect from you
+::: {}
+**The backlash.** Taubes in *Science*: "Epidemiology faces its limits". Pearce and the Sussers in *AJPH*: we've lost sight of populations
 :::
-
-::: msg-item
-**Early is the right time**\
-Easier to choose a direction before you're deep into a thesis
+::: {}
+2016
+:::
+::: {}
+**Round two, in *IJE*.** Do DAGs and potential outcomes clarify our questions, or restrict them?
+:::
+::: {}
+2019–20
+:::
+::: {.today}
+**Today's readings**
 :::
 ::::::
 :::::::
 
 ::: notes
-(~1:00) I'm asking you to think about this at the very beginning of your doctoral training. It may feel abstract, but it's much easier to place your own work intentionally now than to discover in year four that your thesis lives on one side of a debate you didn't know existed.
+(~1:30) The point is the pattern, not the dates: roughly every decade the field argues about whether it cares too much about methods and not enough about health.
+
+- Morris (1957) is the hero of the Davey Smith paper. The "uses" come first and the methods are discussed as they come up.
+- 1986 is the hinge. Rothman's book opens with an abstract chapter on causal inference. Robins's g-formula paper and Greenland & Robins on exchangeability come out the same year. That's the lineage of what you learned in 703/704.
+- 1995-96: Taubes is a journalist, and the piece stung. The Pearce and Susser & Susser papers are in the same May 1996 issue of AJPH.
+- 2016: Vandenbroucke, Broadbent & Pearce, and Krieger & Davey Smith, with a pile of commentaries. We come back to this in Unit 3.
 :::
 
-## The two readings {.vcenter}
+## Who's talking? {.vcenter}
 
 ::::::: roomy
 :::::: msg-list
 ::: msg-item
-**Davey Smith (2019): "Post-modern epidemiology"**\
-A historical view, and a critique of methods-first training
+**George Davey Smith** (Bristol)\
+Started out just as *Modern Epidemiology* appeared. Best known for Mendelian randomization; long-time critic of "risk factor" studies
 :::
 
 ::: msg-item
-**Lesko, Keil & Edwards (2020): "The epidemiologic toolbox"**\
-Matching tools to kinds of questions: descriptive, synthesized causal evidence, and specific interventions
+**Catherine Lesko** (Johns Hopkins), **Alexander Keil** and **Jessie Edwards** (UNC)\
+Early-career when they wrote this. Trained in a "causal" curriculum, and teaching it to people like you
 :::
 ::::::
 :::::::
 
 ::: notes
-(~1:15) One reading looks back and one looks at your toolbox today. Davey Smith asks what we may have lost by putting methods first; the title plays on "Modern Epidemiology". Lesko and colleagues are early-career researchers trained much like you. They take the tools as given and ask which questions each tool can actually answer. Don't summarize further. That's the discussion leader's job.
+(~1:15) Affiliations are as printed on the papers.
+
+Neither side is neutral, and both say so. Davey Smith's conflict of interest statement is worth reading out loud: it admits to now being the same age as the grumpy senior critics quoted in the paper. Also notice where the solution points: biology and genetics, which is Davey Smith's own line of work (the 2003 Mendelian randomization paper with Ebrahim).
+
+Lesko and colleagues say they are torn between defending formal causal methods and warning people off using them indiscriminately. They're also writing from inside the generation being criticized.
+
+Don't say who I think is right. Save it for the end.
 :::
 
-## Questions to carry into discussion {.vcenter}
+## A case to keep in mind: vitamin E {.vcenter}
 
 ::::::: roomy
 :::::: msg-list
 ::: msg-item
-**Is "methods meeting matter" a real tension, or a false choice?**
+**1993**\
+Two large cohorts in *NEJM*: vitamin E users have much lower risk of heart disease
 :::
 
 ::: msg-item
-**Which kind of question does *your* research ask?**\
-And are the tools you're learning the right ones for it?
+**Around 2000**\
+More than a third of US adults are taking supplements with vitamin E
 :::
 
 ::: msg-item
-**What would each author think of the other's paper?**
+**Then the trials**\
+One after another, no cardiovascular benefit
+:::
+
+::: msg-item
+**[Would better methods have saved us?]{.red}**
+:::
+::::::
+:::::::
+
+::: footnote
+As told in Davey Smith (2019), p. 1415
+:::
+
+::: notes
+(~1:15) This is Davey Smith's example, and Davey Smith's telling of it. It's a good test case for both papers because the exposure was well defined: people taking supplements, compared with trials of people taking supplements. So the usual excuse, that the studies asked different questions, doesn't work very well.
+
+Leave the question hanging. Was it confounding that a better analysis could have fixed? The wrong design? Or the wrong kind of evidence altogether?
+:::
+
+## Why this matters to you {.vcenter}
+
+::::::: roomy
+:::::: msg-list
+::: msg-item
+**This is a fight about how to train you**\
+1982, Abe Lilienfeld: "we are training technocrats"\
+2020, Lesko et al.: faculty and students still disagree about what belongs in methods courses and theses
+:::
+
+::: msg-item
+**You will meet both sides**\
+On your committee, in peer review, and probably in this room
+:::
+
+::: msg-item
+**So where does your own work sit?**\
+Describing a problem, looking for causes, or estimating an effect?
 :::
 ::::::
 :::::::
 
 ::: notes
-(~1:00) Leave these up while handing off to the discussion leader. The third question is a good one to come back to if the discussion stalls.
+(~1:00) The Lilienfeld line is quoted in the Davey Smith paper. It was written before nearly everything you were taught in 703/704.
+
+The last item uses the distinction that Lesko et al. draw. Ask people to have an answer in their head for their own thesis, then hand over to the discussion leader.
+
+[SAM: a short story of your own would work better here than anything I can write, e.g., a time a reviewer or committee member pushed you from one side or the other.]
 :::
 
-## References
+## If you want more {.smaller}
 
-::: {#refs}
+:::::: msg-list
+::: msg-item
+**The view from outside:** Taubes (1995), "Epidemiology faces its limits", *Science*. [10.1126/science.7618077](https://doi.org/10.1126/science.7618077)
+:::
+
+::: msg-item
+**The critique from inside:** Pearce (1996), "Traditional epidemiology, modern epidemiology, and public health", *AJPH*. [10.2105/ajph.86.5.678](https://doi.org/10.2105/ajph.86.5.678)
+:::
+
+::: msg-item
+**What is our job, anyway?** Rothman, Adami & Trichopoulos (1998), "Should the mission of epidemiology include the eradication of poverty?", *Lancet*. [10.1016/s0140-6736(98)01327-0](https://doi.org/10.1016/s0140-6736(98)01327-0)
+:::
+
+::: msg-item
+**Round two:** Krieger & Davey Smith (2016), "The tale wagged by the DAG", *IJE*. [10.1093/ije/dyw114](https://doi.org/10.1093/ije/dyw114)
+:::
+
+::: msg-item
+**Where Lesko went next:** Fox, Murray, Lesko & Sealy-Jefferson (2022), "On the need to revitalize descriptive epidemiology", *AJE*. [10.1093/aje/kwac056](https://doi.org/10.1093/aje/kwac056)
+:::
+::::::
+
+::: notes
+(No time budget.) Leave this up during the handover, or skip it. It's here for people who come back to the slides, especially for the essay.
+
+If the discussion stalls later: What would each author think of the other's paper?
 :::
