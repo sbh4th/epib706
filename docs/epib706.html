@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.19">
+<meta name="generator" content="quarto-1.8.26">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,16 +10,10 @@
 
 <title>EPIB 706: Doctoral Seminar</title>
 <style>
-/* Default styles provided by pandoc.
-** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
-*/
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -38,14 +32,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="./">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-08a79531146140abdd71402d4a5741a1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-02a3b5a870e8fb0ea9bd7ed76617a419.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -78,7 +73,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;600&amp;display=swap" rel="stylesheet">
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -389,13 +384,13 @@ window.Quarto = {
 <section id="what-2" class="level4">
 <h4 class="anchored" data-anchor-id="what-2">What:</h4>
 <ul>
-<li><p><span class="citation" data-cites="hernan2019">Miguel A. Hernán, John Hsu, and Brian Healy <span>“A <span>Second Chance</span> to <span>Get Causal Inference Right</span>: <span>A Classification</span> of <span>Data Science Tasks</span>,”</span> <em>CHANCE</em> 32, no. 1 (January 2, 2019): 42–49, <a href="https://doi.org/10.1080/09332480.2019.1579578">https://doi.org/10.1080/09332480.2019.1579578</a>.</span></p></li>
+<li><p><span class="citation" data-cites="fox2026">Matthew P Fox et al. <span>“Confusion in Evaluating Research Quality Comes from Lack of Clarity: The Case for Explicit Research Questions,”</span> <em>American Journal of Epidemiology</em> 195, no. 12 (December 2, 2026): 3250–55, <a href="https://doi.org/10.1093/aje/kwag201">https://doi.org/10.1093/aje/kwag201</a>.</span></p></li>
 <li><p><span class="citation" data-cites="kaufman2017">Jay S. Kaufman <span>“Statistics, <span>Adjusted Statistics</span>, and <span>Maladjusted Statistics</span>,”</span> <em>American Journal of Law &amp; Medicine</em> 43, no. 2–3 (May 2017): 193–208, <a href="https://doi.org/10.1177/0098858817723659">https://doi.org/10.1177/0098858817723659</a>.</span></p></li>
 </ul>
 </section>
 <section id="why-2" class="level4">
 <h4 class="anchored" data-anchor-id="why-2">Why:</h4>
-<p>What is the relationship between research questions and methods? Should we just use multivariable regression for everything? Does it actually matter? The paper by Hernan and colleagues tries to lay out how questions and methods should be aligned in empirical data science research. This paper was written when enthusiasm for machine learning and other empirical data science algorithms began achieving a high degree of influence, and their paper aims to try and clarify the utility of being clear about the question being asked, the methods used to answer it, and the role of expert knowledge in generating the result. Kaufman’s paper is more focused on methods and questions for descriptive epidemiologic studies, and the thorny problems that come with decisions about when and what to adjust for in these studies.</p>
+<p>What is the relationship between research questions and methods? Should we just use multivariable regression for everything? Does it actually matter? The paper by Fox and colleagues tries to lay out how questions and methods should be aligned in empirical epidemiological research. This paper was written in response to a New York Times Op-Ed criticizing epidemiological research on exercise for confusing correlation with causation. In response, Fox et al.&nbsp;try and clarify the utility of being clear about the question being asked, the methods used to answer it, and the role of expert knowledge in generating the result. Kaufman’s paper is more focused on methods and questions for descriptive epidemiologic studies, and the thorny problems that come with decisions about when and what to adjust for in these studies.</p>
 </section>
 </section>
 </section>
