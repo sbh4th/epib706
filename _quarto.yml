@@ -3,3 +3,6 @@ project:
   output-dir: docs
   render:
     - epib706.qmd
+  resources:
+    - archive/*.html
+    - archive/*.pdf

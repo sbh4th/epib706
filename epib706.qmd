@@ -1,6 +1,6 @@
 ---
 title: "EPIB 706: Doctoral Seminar"
-subtitle: "Winter 2026"
+subtitle: "Winter 2027"
 author: 
   - name: Sam Harper
     affiliations: McGill University
@@ -10,6 +10,12 @@ format:
     number-sections: true
     number-depth: 2
     theme: materia
+    mainfont: "Roboto Slab"
+    include-in-header:
+      text: |
+        <style>
+        </style>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;600&display=swap" rel="stylesheet">
   #pdf:
     #toc: false
     #number-sections: true
@@ -44,8 +50,8 @@ citations-hover: false
 # biblio <- bibtex::read.bib("EPIB706-2024.bib")
 knitr::opts_chunk$set(cache=FALSE, dev='pdf')
 
-w1c1 <- as.Date("2026-01-06")
-w1c2 <- as.Date("2026-01-08")
+w1c1 <- as.Date("2027-01-05")
+w1c2 <- as.Date("2027-01-07")
 
 classdate <- function(obj, adv) {
  tues <- obj + 7*(adv - 1)
@@ -62,7 +68,7 @@ classdate <- function(obj, adv) {
 ```
 
 ::: {.content-visible when-format="html"}
-[PDF version](/epib706-2026.pdf)
+[PDF version](/epib706.pdf)
 :::
 
 ::: {.content-visible when-format="typst"}
@@ -71,9 +77,9 @@ classdate <- function(obj, adv) {
 
 | **About me** | **About class** |
 |-----------------------------------------|-------------------------------|
-| sam.harper\@mcgill.ca | [mycourses2.mcgill.ca/d2l/home/840723](https://mycourses2.mcgill.ca/d2l/home/840723) |
-| Hours: by appointment | Hours: Tuesday/Thursday 1135h-1255h |
-| Office: 2001 McGill College, Room 1262 | Location: 2001 McGill College, Room 1135 |
+| sam.harper\@mcgill.ca | [mycourses2.mcgill.ca/d2l/home/928342](https://mycourses2.mcgill.ca/d2l/home/928342) |
+| Hours: by appointment | Hours: Tuesday/Thursday 1435h-1555h |
+| Office: 2001 McGill College, Room 1262 | Location: 2001 McGill College, Room 1140 |
 
 : {tbl-colwidths="\[45,55\]"}
 
@@ -84,7 +90,7 @@ about <- data.frame(
   Me = c("sam.harper[at]mcgill.ca", 
     "by appointment",
     "2001 McGill College, Room 1262"),
-  Class = c("[mycourses2.mcgill.ca/d2l/home/840723](https://mycourses2.mcgill.ca/d2l/home/840723)", "Tues/Thurs 1135h-1255h", "2001 McGill College, Room 1135")
+  Class = c("[mycourses2.mcgill.ca/d2l/home/840723](https://mycourses2.mcgill.ca/d2l/home/840723)", "Tues/Thurs 1435h-1555h", "2001 McGill College, Room 1140")
 )
 colnames(about) <- c("", "Me", "Class")
 tt(about) |>
@@ -119,7 +125,7 @@ A couple of features of Persuall that you may want to use:
 
 ## Writing
 
-The discussions in the course are meant to activate your critical thinking skills, and to encourage you to synthesize your own thoughts on the material, particularly as it may relate to your area of research interest. Toward that end, over the course of the semester you will be asked to submit **one** original, critical essay that explores a topic of relevance to epidemiologic science. It may be a direct response to material that we read or discuss in class, or it may be an essay exploring other topics relevant to your work that demonstrate a good-faith effort to engage with the class material. These should take the form of a commentary similar (in spirit) to those we have read during the semester, and should be no longer than 2500 words. An outline of the essay, including the basic arguments you want to make, is due on [**March 17, 2026**]{style="color: red"} and the final essay is due on [**April 16, 2026**]{style="color: red"}. I will provide examples of what I think are good pieces of writing to aspire to. And who knows, you just may end up publishing what you write for this course!^[The published paper by Goulden assigned for Unit 3 was written for EPIB 706.]
+The discussions in the course are meant to activate your critical thinking skills, and to encourage you to synthesize your own thoughts on the material, particularly as it may relate to your area of research interest. Toward that end, over the course of the semester you will be asked to submit **one** original, critical essay that explores a topic of relevance to epidemiologic science. It may be a direct response to material that we read or discuss in class, or it may be an essay exploring other topics relevant to your work that demonstrate a good-faith effort to engage with the class material. These should take the form of a commentary similar (in spirit) to those we have read during the semester, and should be no longer than 2500 words. An outline of the essay, including the basic arguments you want to make, is due on [**March 16, 2027**]{style="color: red"} and the final essay is due on [**April 15, 2027**]{style="color: red"}. I will provide examples of what I think are good pieces of writing to aspire to. And who knows, you just may end up publishing what you write for this course!^[The published paper by Goulden assigned for Unit 3 was written for EPIB 706.]
 
 ## Use of Generative AI Tools
 
@@ -177,35 +183,34 @@ In the first substantive session we will talk generally about high-level questio
 
 #### Why:
 
-The Davey Smith paper provides a bit of historical orientation to the 'modern' epidemiology training you are getting, as well as a critique of it in relation to epidemiology's past. I chose the Lesko et al. paper because it focuses on the relationship between the tools of epidemiology (about which you are learning a lot in this first year) and the kinds of questions that can be answered with those tools. In particular, they focus on differences between purely descriptive questions, questions about synthesized evidence on causal relationships, and questions about specific interventions for which we want to estimate a causal effect. I also like that it was written by early career researchers whose training is in many ways similar to your own.
+The Davey Smith paper provides a bit of historical orientation to the 'modern' epidemiology training you are getting, as well as a critique of it in relation to epidemiology's past. I chose the Lesko et al. paper because it focuses on the relationship between the tools of epidemiology (about which you are learning a lot in this first year) and the kinds of questions that can be answered with those tools. In particular, they focus on differences between purely descriptive questions, questions about synthesized evidence on causal relationships, and questions about specific interventions for which we want to estimate a causal effect. I also like that it was written (at the time) by early career researchers whose training is in many ways similar to your own.
 
 ## Unit 2: What is your research question?
 
 Asking good questions is central to advancing epidemiologic knowledge, but what makes a question 'good'? Is 'novelty' more important than making incremental progress? Should it matter whether a given question will produce 'actionable' evidence? And is it problematic if a study's methods are not well aligned with the question it seeks to answer? Is it wasteful (or, even unethical) to produce such work?
 
-### `r classdate(w1c1,2)`: Does it matter whether questions and methods align?
+### `r classdate(w1c1,2)`: What is your question?
+
+#### What: 
+
+- @lundberg2021
+
+#### Why:
+
+What is the relationship between estimands (the quantities we seek to estimate) and research questions? We start with an overview from Lundberg and colleagues, who are sociologists but occupied with the same empirical issues we face when designing research studies to answer questions. Kahan and colleagues on estimands and how to use them in answering research questions. The second paper by Albers et al. is focused on applying this kind of framework to a figure out how one might answer a question like whether physical activity may affect survival after a cancer diagnosis.
+
+### `r classdate(w1c2,2)`: Does it matter whether questions and methods align?
 
 #### What:
 
-- @hernan2019
+- @fox2026
 
 - @kaufman2017
 
 #### Why:
 
-What is the relationship between research questions and methods? Should we just use multivariable regression for everything? Does it actually matter? The paper by Hernan and colleagues tries to lay out how questions and methods should be aligned in empirical data science research. This paper was written when enthusiasm for machine learning and other empirical data science algorithms began achieving a high degree of influence, and their paper aims to try and clarify the utility of being clear about the question being asked, the methods used to answer it, and the role of expert knowledge in generating the result. Kaufman's paper is more focused on methods and questions for descriptive epidemiologic studies, and the thorny problems that come with decisions about when and what to adjust for in these studies. 
+What is the relationship between research questions and methods? Should we just use multivariable regression for everything? Does it actually matter? The paper by Fox and colleagues tries to lay out how questions and methods should be aligned in empirical epidemiological research. This paper was written in response to a New York Times Op-Ed criticizing epidemiological research on exercise for confusing correlation with causation. In response, Fox et al. try and clarify the utility of being clear about the question being asked, the methods used to answer it, and the role of expert knowledge in generating the result. Kaufman's paper is more focused on methods and questions for descriptive epidemiologic studies, and the thorny problems that come with decisions about when and what to adjust for in these studies. 
 
-### `r classdate(w1c2,2)`: Estimands and practical questions
-
-#### What:
-
-- @kahan2023
-
-- @albers2025
-
-#### Why:
-
-What is the relationship between estimands (the quantities we seek to estimate) and research questions? We start with an overview from Kahan and colleagues on estimands and how to use them in answering research questions. The second paper by Albers et al. is focused on applying this kind of framework to a figure out how one might answer a question like whether physical activity may affect survival after a cancer diagnosis. 
 
 ## Unit 3: How important is formal causal inference?
 
@@ -391,7 +396,7 @@ We have spent time now thinking about developing questions, considering whether 
 
 #### Why:
 
-Despite the clear importance of considering to whom study results should apply, there has been little formal work on what assumptions are needed to derive quantitative estimates of effects in different external populations, whether those refer to the target population or a population that is external to the target. Lesko et al.'s 2017 paper provides a formal approach to these issues, using a potential outcomes perspective. The second paper by Lekso et al. is less formal and provides a bit more context for thinking about how to integrate both internal and external validity in the context of a single study. Together these two papers argue that we should consider formal approaches to generalizability, and provide some guidance as to what assumptions (and potentially data) would be needed to do so.
+Despite the clear importance of considering to whom study results should apply, there has been little formal work on what assumptions are needed to derive quantitative estimates of effects in different external populations, whether those refer to the target population or a population that is external to the target. Lesko et al.'s 2017 paper provides a formal approach to these issues, using a potential outcomes perspective. The second paper by Lesko et al. is less formal and provides a bit more context for thinking about how to integrate both internal and external validity in the context of a single study. Together these two papers argue that we should consider formal approaches to generalizability, and provide some guidance as to what assumptions (and potentially data) would be needed to do so.
 
 ### `r classdate(w1c2,10)`: Should we generalize to individuals?
 

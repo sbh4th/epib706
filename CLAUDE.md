@@ -4,25 +4,33 @@ Sam Harper's PhD seminar syllabus, written in Quarto and published as a GitHub P
 
 ## How the site is built
 
-- `_quarto.yml` is a website project with `output-dir: docs`. It renders **only** `epib706.qmd`.
-- `epib706.qmd` is the **live, stable-URL syllabus**. It renders to `docs/epib706.html` and `docs/epib706.pdf`, and `docs/index.html` redirects to `epib706.html`.
-- Year-specific files (`epib706-2024.qmd`, `epib706-2026.qmd`, `epib706-2027.qmd`) are archives or drafts. They are **not** rendered to the site.
+- `_quarto.yml` is a website project with `output-dir: docs`. It renders **only** `epib706.qmd`, and copies the finished pages in `archive/` to `docs/archive/`.
+- `epib706.qmd` is always the **current syllabus**, at a stable URL. It renders to `docs/epib706.html` and `docs/epib706.pdf`, and `docs/index.html` redirects to `epib706.html`.
+- `archive/` holds past years: a finished, self-contained HTML page and PDF for each (2023 is PDF only), plus the `.qmd` and `.bib` source for reference. They are published as they are at `https://samharper.org/epib706/archive/epib706-YYYY.html`. Don't re-render them; that way later `.bib`, template or Quarto changes can't alter them.
+- The teaching page (https://samharper.org/teaching/#epib-706) links to the current and archived versions. Its source is `teaching/index.qmd` in the separate `qweb` repo, which publishes from its own `docs/`. The 2023 and Fall 2020 syllabi are hosted there.
 - Each file has two output formats: HTML (theme materia) and Typst PDF, using `typst-template.typ`, `typst-show.typ`, the C059 font from `fonts/`, and `chicago-syllabus.csl`.
 - The bibliography is `EPIB706.bib`, a Zotero/Better BibTeX export. Re-exports can rename citation keys. For example, `downes2020` became `downes2020a` and `lesko2020` became `lesko2020a`. After re-exporting, check that every `@key` in the .qmd files still exists, or the Typst PDF build fails.
 - Class dates come from an R chunk: `w1c1` is the first Tuesday, `w1c2` the first Thursday, and `classdate(w1c1, week)`. Week 9 is the winter-break placeholder.
 - `docs/`, `site_libs/`, `*_cache/` and `*.typ` are generated. On a merge conflict in generated files, settle the `.qmd`/`_quarto.yml` side first and then take one side's output or re-render. Don't hand-merge them.
 
-## Status (as of Nov 2026): Winter 2027 term
+## Starting a new year
 
-- `epib706-2027.qmd` is the working draft for Winter 2027. It has the same units and readings as 2026, including the Feb 2026 swap of Lu 2025 for Lesko 2020 (`lesko2020a`) in Unit 9.
+1. Save the finished year, before any new render overwrites it. Copy `epib706.qmd` and `EPIB706.bib` to `archive/` as `epib706-YYYY.qmd` and `EPIB706-YYYY.bib`, and `docs/epib706.pdf` to `archive/epib706-YYYY.pdf`.
+2. Make the archive page in a scratch folder with the `.qmd`, `.bib`, `.csl`, `typst-*.typ` and `fonts/`. Change the "PDF version" link to `epib706-YYYY.pdf`, run `quarto render FILE.qmd --to html -M embed-resources:true`, and copy the HTML to `archive/`.
+3. Edit `epib706.qmd` for the new term: subtitle, `w1c1`/`w1c2`, times, room, deadlines and links. Keep the PDF name as `epib706.pdf`.
+4. Run `quarto render`, check the pages, commit and push.
+5. Add the archived year to the teaching page in `qweb`. Push this repo first so the link works.
+
+## Status (as of Dec 2026): Winter 2027 term
+
+- `epib706.qmd` is the Winter 2027 syllabus. The live site switches from 2026 to 2027 when this is pushed.
   - Class meets Tue/Thu 1435h–1555h in 2001 McGill College, Room 1140. It starts Tue 2027-01-05, and the last class is Thu 2027-04-08.
   - Essay outline is due 2027-03-16 and the final essay 2027-04-15.
-- The live site still shows the 2026 syllabus (Sam's decision, Nov 2026). When publishing for January, copy the 2027 content into `epib706.qmd`. Then set the PDF `output-file` and the "PDF version" link to `epib706.pdf`, not a year-stamped name, and re-render.
-- Still to update in the 2027 draft:
+- Still to update for 2027:
   - Winter break week: it is assumed to be Mar 2/4, 2027. Check this against McGill's 2027 calendar.
   - New MyCourses course ID: `840723` is the 2026 shell. It appears in the info table and in the Discussions link.
   - New Google sign-up sheet link, and the "24 sessions and 16 students" sentence.
-- Known bug on the live site: `epib706.qmd` links to `/epib706-2026.pdf`, but the published PDF is `docs/epib706.pdf`.
+  - Unit 2, first session: the "Why" paragraph still discusses Kahan and Albers, but only Lundberg is listed.
 
 ## Candidate 2025–26 readings (explored Nov 2026, none added yet)
 
