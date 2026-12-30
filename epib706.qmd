@@ -276,7 +276,7 @@ How should we think about a factor like race when considering disease risk? Taki
 
 Okay, we've talked about the role of asking good questions, whether non-manipulable factors are causes and ways to investigate them, and whether we need well-specified interventions for causal questions, but let's now turn toward more practical concerns (ha). You want to study exposure $X$, which is not known to be either harmful or beneficial, *can* be ethically and feasibly manipulated, and has plausible reasons for why it should affect $Y$. What kind of design should you use? Should you try and design a randomized evaluation? What would be the benefits? What drawbacks? What are the implications for external generalizability or understanding the mechanisms through which it may affect $Y$?
 
-### `r classdate(w1c1,5)`: Are RCT's special?
+### `r classdate(w1c1,5)`: Are RCTs special?
 
 #### What:
 
